@@ -17,7 +17,7 @@
     "ci": "npm run check && npm test && npm run build"
   },
   "dependencies": {
-    "@electric-sql/pglite": "^0.5.16",
+    "@electric-sql/pglite": "^0.6.0",
     "pg": "^8.23.1"
   }
 }
